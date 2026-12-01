@@ -1,0 +1,6 @@
+{
+  "name": "VitalPaso",
+  "description": "App personal para realizar caminatas por GPS o circuito en metros, sesiones de fisioterapia, bicicleta fija e hidratación diaria, con metas editables y premios por progreso.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": []
+}
